@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Send Mail</title>
+</head>
+<body>
+
+<h2>Send Mail</h2>
+
+<form action="/mail/send" method="post">
+    <label>To:</label><br>
+    <input name="to"><br><br>
+
+    <label>Subject:</label><br>
+    <input name="subject"><br><br>
+
+    <label>Content:</label><br>
+    <textarea name="body"></textarea><br><br>
+
+    <button type="submit">Send</button>
+</form>
+
+<p th:text="${message}"></p>
+
+</body>
+</html>
